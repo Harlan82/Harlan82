@@ -1,16 +1,80 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/banner.svg" alt="Harlan82 banner" width="100%" />
+</div>
 
-<!--
-**Harlan82/Harlan82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill">
+    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill" alt="Typing SVG" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Harlan82&label=Profile%20views&color=E2562A&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Focus-Embedded%20Vision-E2562A?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20C%20%7C%20STM32-3B82F6?style=flat-square" alt="Stack" />
+  <img src="https://img.shields.io/badge/Platform-Windows%20%2B%20Linux-555555?style=flat-square&logo=linux&logoColor=white" alt="Platform" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 关于我
+
+- 🔭 做 **嵌入式视觉**：相机标定 → 数据标注 → YOLO 训练 → ONNX / INT8 量化 → MaixCAM + STM32 部署
+- 🧰 主力 **Python / C**，日常 Keil MDK + PyCharm，Windows 上跑 Bash
+- 📝 把真实项目里踩过的坑沉淀成可复用的 **Agent Skill**：[embedded-vision-skills](https://github.com/Harlan82/embedded-vision-skills)
+- 🎯 只认一个目标：**同一个坑不踩第二遍**
+
+## 技术栈
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Ultralytics-111111?style=for-the-badge" alt="Ultralytics" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32" />
+  <img src="https://img.shields.io/badge/Keil%20MDK-1B6AC6?style=for-the-badge&logo=arm&logoColor=white" alt="Keil MDK" />
+  <img src="https://img.shields.io/badge/MaixCAM-00A6A6?style=for-the-badge" alt="MaixCAM" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+## GitHub 数据
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Harlan82&hide_border=true&background=0d1117&stroke=30363d&ring=E2562A&fire=E2562A&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=ff9a63&sideLabels=a8b3c2&dates=8b949e" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/E2562A/Harlan82" alt="Contribution chart" width="92%" />
+</div>
+
+## 精选仓库
+
+<p align="center">
+  <a href="https://github.com/Harlan82/embedded-vision-skills">
+    <img src="https://img.shields.io/badge/%F0%9F%93%A6%20embedded--vision--skills-18%20Agent%20Skills-E2562A?style=for-the-badge&logo=github&logoColor=white" alt="embedded-vision-skills" />
+  </a>
+</p>
+
+| Skill 领域 | 内容 |
+|---|---|
+| **模型转换与量化** | `.pt` → ONNX → MaixHub / TPU-MLIR / Pulsar2，INT8 与 BF16 双路线 |
+| **数据集构建** | 相机照片 → YOLO 标注 → 平台可导入 ZIP，含格式互转与灰度增广 |
+| **嵌入式工程** | MaixCAM 组网、离线验证、类别表改造、标定数据分析 |
+| **方法论** | YOLO 训练调参的源码级事实、无标签真值下的增量闭环 |
+| **文档与演示** | PPTX → 可交互 SVG/HTML 演示页（视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜） |
+
+## 联系我
+
+<p align="center">
+  <a href="mailto:206817575@qq.com"><img src="https://img.shields.io/badge/Email-206817575%40qq.com-E2562A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Harlan82"><img src="https://img.shields.io/badge/GitHub-Harlan82-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<div align="center">
+  <sub>把踩过的坑写成手册，让下一次不再踩。</sub>
+</div>

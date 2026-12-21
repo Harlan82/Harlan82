@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Harlan82 — Embedded Vision · Agent Skills">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#151226"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#E2562A" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#E2562A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="0.95" r="0.6">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff8a4c"/>
+      <stop offset="1" stop-color="#E2562A"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="300" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)"/>
+  <rect width="1280" height="300" fill="url(#glow1)"/>
+  <rect width="1280" height="300" fill="url(#glow2)"/>
+
+  <!-- 左侧文字 -->
+  <g font-family="'Segoe UI','Microsoft YaHei','PingFang SC',system-ui,sans-serif">
+    <rect x="72" y="62" width="34" height="4" rx="2" fill="url(#accent)"/>
+    <text x="118" y="69" font-family="Consolas,'SFMono-Regular',monospace" font-size="14" letter-spacing="3.2" fill="#ff9a63">EMBEDDED VISION · AGENT SKILLS</text>
+
+    <text x="70" y="158" font-size="84" font-weight="800" fill="#f0f6fc" letter-spacing="-1">Harlan82</text>
+    <text x="73" y="200" font-size="21" fill="#a8b3c2">相机标定 → 数据标注 → YOLO 训练 → 量化部署 → MaixCAM / STM32</text>
+
+    <g transform="translate(73,236)">
+      <rect x="0" y="0" width="150" height="30" rx="15" fill="#E2562A" fill-opacity="0.16" stroke="#E2562A" stroke-opacity="0.55"/>
+      <circle cx="18" cy="15" r="4" fill="#ff8a4c"/>
+      <text x="30" y="20" font-size="13" fill="#ffb08a" font-weight="600">Python · C · 视觉</text>
+      <rect x="162" y="0" width="176" height="30" rx="15" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6" stroke-opacity="0.5"/>
+      <circle cx="180" cy="15" r="4" fill="#60a5fa"/>
+      <text x="192" y="20" font-size="13" fill="#a9c9ff" font-weight="600">把踩过的坑写成手册</text>
+    </g>
+  </g>
+
+  <!-- 右侧：芯片 + 旋转检测框 -->
+  <g transform="translate(1000,150)">
+    <circle cx="0" cy="0" r="112" fill="none" stroke="#E2562A" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="5 7"/>
+    <circle cx="0" cy="0" r="86" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1.5"/>
+
+    <!-- 芯片 -->
+    <g transform="translate(-44,-44)">
+      <g stroke="#5b6b82" stroke-width="3" stroke-linecap="round">
+        <path d="M14 -12v-10M30 -12v-10M46 -12v-10M62 -12v-10M14 100v10M30 100v10M46 100v10M62 100v10"/>
+        <path d="M-12 14h-10M-12 30h-10M-12 46h-10M-12 62h-10M100 14h10M100 30h10M100 46h10M100 62h10"/>
+      </g>
+      <rect x="0" y="0" width="88" height="88" rx="12" fill="url(#chip)" stroke="#4b5b73" stroke-width="2"/>
+      <rect x="20" y="20" width="48" height="48" rx="8" fill="#E2562A" fill-opacity="0.16" stroke="#E2562A" stroke-opacity="0.7" stroke-width="1.6"/>
+      <circle cx="44" cy="44" r="9" fill="none" stroke="#ff8a4c" stroke-width="2.2"/>
+      <circle cx="44" cy="44" r="3" fill="#ff8a4c"/>
+      <path d="M44 22v6M44 60v6M22 44h6M60 44h6" stroke="#ff8a4c" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- 旋转检测框（OBB） -->
+    <g transform="rotate(-18)" filter="url(#soft)">
+      <rect x="-78" y="-46" width="156" height="92" rx="6" fill="none" stroke="#ff8a4c" stroke-width="2.4" stroke-dasharray="14 7"/>
+    </g>
+    <g transform="rotate(-18)">
+      <path d="M-78 -46h16M-78 -46v16M78 -46h-16M78 -46v16M-78 46h16M-78 46v-16M78 46h-16M78 46v-16" stroke="#ffb08a" stroke-width="4" stroke-linecap="round"/>
+      <rect x="44" y="-74" width="70" height="22" rx="6" fill="#E2562A"/>
+      <text x="79" y="-59" text-anchor="middle" font-family="Consolas,monospace" font-size="12" font-weight="700" fill="#fff">OBB 0.97</text>
+    </g>
+
+    <!-- 四角刻度 -->
+    <path d="M-122 -60v-14h14M122 -60v-14h-14M-122 60v14h14M122 60v14h-14" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
