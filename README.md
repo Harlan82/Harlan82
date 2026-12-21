@@ -56,7 +56,10 @@
 
 <p align="center">
   <a href="https://github.com/Harlan82/embedded-vision-skills">
-    <img src="https://img.shields.io/badge/%F0%9F%93%A6%20embedded--vision--skills-18%20Agent%20Skills-E2562A?style=for-the-badge&logo=github&logoColor=white" alt="embedded-vision-skills" />
+    <img src="https://img.shields.io/badge/%F0%9F%93%A6%20embedded--vision--skills-17%20Agent%20Skills-E2562A?style=for-the-badge&logo=github&logoColor=white" alt="embedded-vision-skills" />
+  </a>
+  <a href="https://github.com/Harlan82/pptx-to-svg-deck">
+    <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20pptx--to--svg--deck-PPTX%20%E2%86%92%20SVG%20Deck-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="pptx-to-svg-deck" />
   </a>
 </p>
 
@@ -66,7 +69,8 @@
 | **数据集构建** | 相机照片 → YOLO 标注 → 平台可导入 ZIP，含格式互转与灰度增广 |
 | **嵌入式工程** | MaixCAM 组网、离线验证、类别表改造、标定数据分析 |
 | **方法论** | YOLO 训练调参的源码级事实、无标签真值下的增量闭环 |
-| **文档与演示** | PPTX → 可交互 SVG/HTML 演示页（视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜） |
+
+另一个独立仓库：**[pptx-to-svg-deck](https://github.com/Harlan82/pptx-to-svg-deck)** — 中文课件 PPTX → 可交互 SVG/HTML 演示页（视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜）。
 
 ## 联系我
 
