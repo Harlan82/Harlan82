@@ -3,16 +3,17 @@
 </div>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD">
-    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD" alt="打字特效" />
+  <a href="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;HarmonyOS%20%E5%8E%9F%E7%94%9F%E5%BA%94%E7%94%A8%20%C2%B7%20%E8%AF%8D%E5%B1%BF;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD">
+    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;HarmonyOS%20%E5%8E%9F%E7%94%9F%E5%BA%94%E7%94%A8%20%C2%B7%20%E8%AF%8D%E5%B1%BF;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD" alt="打字特效" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Harlan82&label=%E4%B8%BB%E9%A1%B5%E8%AE%BF%E9%97%AE&color=E2562A&style=flat-square" alt="主页访问" />
   <img src="https://img.shields.io/badge/%E6%96%B9%E5%90%91-%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89-E2562A?style=flat-square" alt="方向" />
-  <img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%A0%88-Python%20%7C%20C%20%7C%20STM32-3B82F6?style=flat-square" alt="技术栈" />
-  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%2B%20Linux-555555?style=flat-square&logo=linux&logoColor=white" alt="平台" />
+  <img src="https://img.shields.io/badge/%E9%B8%BF%E8%92%99-ArkTS%20%2F%20ArkUI%20%E5%8E%9F%E7%94%9F-00A6A6?style=flat-square" alt="鸿蒙原生" />
+  <img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%A0%88-Python%20%7C%20C%20%7C%20ArkTS%20%7C%20STM32-3B82F6?style=flat-square" alt="技术栈" />
+  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%2B%20Linux%20%2B%20HarmonyOS-555555?style=flat-square&logo=linux&logoColor=white" alt="平台" />
 </p>
 
 ---
@@ -20,8 +21,9 @@
 ## 关于我
 
 - 🔭 做 **嵌入式视觉**：相机标定 → 数据标注 → YOLO 训练 → ONNX / INT8 量化 → MaixCAM + STM32 部署
+- 📱 也写 **HarmonyOS 原生应用**：[词屿](https://github.com/Harlan82/ciyu-harmonyos)（ArkTS / ArkUI，零 WebView）：智感握姿、系统 TTS、RdbStore、光随指动，考研背词 + 408 真题，仅供练习
 - 🎬 也做 **课件 / 演示自动化**：中文 PPTX 课件 → 单文件夹可交互 SVG/HTML 演示页，视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜
-- 🧰 主力 **Python / C**，日常 Keil MDK + PyCharm，Windows 上跑 Bash
+- 🧰 主力 **Python / C / ArkTS**，日常 Keil MDK + PyCharm + DevEco Studio，Windows 上跑 Bash
 - 📝 把真实项目里踩过的坑沉淀成可复用的**智能体技能**（嵌入式视觉 17 个 + 演示文档 1 个）与配套工具脚本，分仓库维护
 - 🎯 只认一个目标：**同一个坑不踩第二遍**
 
@@ -41,6 +43,9 @@
   <img src="https://img.shields.io/badge/MaixCAM-00A6A6?style=for-the-badge" alt="MaixCAM" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/ArkTS-3178C6?style=for-the-badge" alt="ArkTS" />
+  <img src="https://img.shields.io/badge/HarmonyOS-00A6A6?style=for-the-badge" alt="HarmonyOS" />
+  <img src="https://img.shields.io/badge/DevEco%20Studio-1F6FEB?style=for-the-badge" alt="DevEco Studio" />
 </p>
 
 ## GitHub 数据
@@ -54,6 +59,10 @@
 </div>
 
 ## 精选仓库
+
+<table>
+<tr>
+<td valign="top" width="50%">
 
 <p align="center">
   <a href="https://github.com/Harlan82/embedded-vision-skills">
@@ -70,7 +79,27 @@
 | 嵌入式工程 | MaixCAM 组网、离线验证、类别表改造、标定数据分析 |
 | 方法论 | YOLO 训练调参的源码级事实、无标签真值下的增量闭环 |
 
-<table>
+</td>
+<td valign="top" width="50%">
+
+<p align="center">
+  <a href="https://github.com/Harlan82/ciyu-harmonyos">
+    <img src="https://img.shields.io/badge/%F0%9F%93%B1%20%E8%AF%8D%E5%B1%BF%20%C2%B7%20%E9%B8%BF%E8%92%99%E5%8E%9F%E7%94%9F%E7%89%88-ArkTS%20%2F%20ArkUI%20%E5%8E%9F%E7%94%9F%E5%BA%94%E7%94%A8-00A6A6?style=for-the-badge&logo=github&logoColor=white" alt="词屿鸿蒙原生版" />
+  </a>
+</p>
+
+**HarmonyOS 原生应用 · 仅供练习**
+
+| 鸿蒙原生特性 | 实现 |
+|---|---|
+| 智感握姿 | `MultimodalAwarenessKit` 导航条随握持手靠左 / 靠右 / 居中，不支持自动降级 |
+| 系统语音合成 | `CoreSpeechKit` 离线 TTS，`en-US → en-GB → zh-CN` 降级链 |
+| 原生存储与账号 | `relationalStore` 五表 + `CryptoArchitectureKit` 随机盐 SHA-256 本机账号 |
+| 沉浸光感 | 光随指动（命中测试透明光膜）+ Canvas 粒子 + 径向渐变柔光 |
+| 系统能力 | 文件选择器备份免存储权限、触感反馈、`ImageKit` PixelMap、安全区 / 常亮 |
+
+</td>
+</tr>
 <tr>
 <td valign="top" width="50%">
 

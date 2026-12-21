@@ -90,13 +90,13 @@
       <circle class="dot" cx="18" cy="15" r="4" fill="#ff8a4c"/>
       <text x="30" y="20" font-size="13" fill="#ffb08a" font-weight="600">Python · C · 视觉</text>
 
-      <rect x="162" y="0" width="176" height="30" rx="15" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6" stroke-opacity="0.5"/>
+      <rect x="162" y="0" width="204" height="30" rx="15" fill="#3b82f6" fill-opacity="0.14" stroke="#3b82f6" stroke-opacity="0.5"/>
       <circle class="dot d2" cx="180" cy="15" r="4" fill="#60a5fa"/>
-      <text x="192" y="20" font-size="13" fill="#a9c9ff" font-weight="600">把踩过的坑写成手册</text>
+      <text x="188" y="20" font-size="13" fill="#a9c9ff" font-weight="600">HarmonyOS 原生应用 · 词屿</text>
 
-      <rect x="350" y="0" width="178" height="30" rx="15" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.5"/>
+      <rect x="378" y="0" width="178" height="30" rx="15" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.5"/>
       <circle class="dot d3" cx="368" cy="15" r="4" fill="#c4b5fd"/>
-      <text x="380" y="20" font-size="13" fill="#d6ccff" font-weight="600">PPTX → 可交互 SVG 演示页</text>
+      <text x="388" y="20" font-size="13" fill="#d6ccff" font-weight="600">PPTX → 可交互 SVG 演示页</text>
     </g>
   </g>
 
