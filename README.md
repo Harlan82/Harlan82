@@ -3,16 +3,16 @@
 </div>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill">
-    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill" alt="Typing SVG" />
+  <a href="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD">
+    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%E6%99%BA%E8%83%BD%E4%BD%93%E6%8A%80%E8%83%BD" alt="打字特效" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Harlan82&label=Profile%20views&color=E2562A&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Embedded%20Vision-E2562A?style=flat-square" alt="Focus" />
-  <img src="https://img.shields.io/badge/Stack-Python%20%7C%20C%20%7C%20STM32-3B82F6?style=flat-square" alt="Stack" />
-  <img src="https://img.shields.io/badge/Platform-Windows%20%2B%20Linux-555555?style=flat-square&logo=linux&logoColor=white" alt="Platform" />
+  <img src="https://komarev.com/ghpvc/?username=Harlan82&label=%E4%B8%BB%E9%A1%B5%E8%AE%BF%E9%97%AE&color=E2562A&style=flat-square" alt="主页访问" />
+  <img src="https://img.shields.io/badge/%E6%96%B9%E5%90%91-%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89-E2562A?style=flat-square" alt="方向" />
+  <img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%A0%88-Python%20%7C%20C%20%7C%20STM32-3B82F6?style=flat-square" alt="技术栈" />
+  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%2B%20Linux-555555?style=flat-square&logo=linux&logoColor=white" alt="平台" />
 </p>
 
 ---
@@ -22,7 +22,7 @@
 - 🔭 做 **嵌入式视觉**：相机标定 → 数据标注 → YOLO 训练 → ONNX / INT8 量化 → MaixCAM + STM32 部署
 - 🎬 也做 **课件 / 演示自动化**：中文 PPTX 课件 → 单文件夹可交互 SVG/HTML 演示页，视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜
 - 🧰 主力 **Python / C**，日常 Keil MDK + PyCharm，Windows 上跑 Bash
-- 📝 把真实项目里踩过的坑沉淀成可复用的 **Agent Skill**（嵌入式视觉 17 个 + 演示文档 1 个）与配套工具脚本，分仓库维护
+- 📝 把真实项目里踩过的坑沉淀成可复用的**智能体技能**（嵌入式视觉 17 个 + 演示文档 1 个）与配套工具脚本，分仓库维护
 - 🎯 只认一个目标：**同一个坑不踩第二遍**
 
 ## 技术栈
@@ -57,11 +57,11 @@
 
 <p align="center">
   <a href="https://github.com/Harlan82/embedded-vision-skills">
-    <img src="https://img.shields.io/badge/%F0%9F%93%A6%20embedded--vision--skills-17%20Agent%20Skills-E2562A?style=for-the-badge&logo=github&logoColor=white" alt="embedded-vision-skills" />
+    <img src="https://img.shields.io/badge/%F0%9F%93%A6%20%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E6%8A%80%E8%83%BD%E5%BA%93-17%20%E4%B8%AA%E6%8A%80%E8%83%BD-E2562A?style=for-the-badge&logo=github&logoColor=white" alt="嵌入式视觉技能库" />
   </a>
 </p>
 
-**嵌入式视觉 · Agent Skills**
+**嵌入式视觉 · 智能体技能库**
 
 | 领域 | 内容 |
 |---|---|
@@ -76,16 +76,16 @@
 
 <p align="center">
   <a href="https://github.com/Harlan82/maixcam-480-capture">
-    <img src="https://img.shields.io/badge/%F0%9F%93%B7%20maixcam--480--capture-480%C3%97480%20Capture-00A6A6?style=for-the-badge&logo=github&logoColor=white" alt="maixcam-480-capture" />
+    <img src="https://img.shields.io/badge/%F0%9F%93%B7%20MaixCAM%20480%20%E9%87%87%E5%9B%BE-480%C3%97480%20%E8%87%AA%E5%8A%A8%E9%87%87%E5%9B%BE-00A6A6?style=for-the-badge&logo=github&logoColor=white" alt="MaixCAM 480 采图" />
   </a>
 </p>
 
-**MaixCAM 采图工具 · Python**
+**MaixCAM 采图工具**
 
 | 能力 | 实现 |
 |---|---|
 | 纯采图 | 480×480 彩色原图落盘，不加载模型、不写标注 |
-| 三路触发 | 固定节拍定时、终端回车补采、`touch` 触发文件 |
+| 三路触发 | 固定节拍定时、终端回车补采、`touch` 触发出图文件 |
 | 反馈提示 | 纯 Python 合成 WAV「滴」一声；无喇叭机型改 LED 闪光 |
 | 可追溯 | 每轮会话目录 + `meta.json` + `采集日志.csv`，坏屏也能跑 |
 
@@ -94,11 +94,11 @@
 
 <p align="center">
   <a href="https://github.com/Harlan82/pptx-to-svg-deck">
-    <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20pptx--to--svg--deck-PPTX%20%E2%86%92%20SVG%20Deck-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="pptx-to-svg-deck" />
+    <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20%E8%AF%BE%E4%BB%B6%E8%BD%AC%E6%BC%94%E7%A4%BA%E9%A1%B5-PPTX%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%E6%BC%94%E7%A4%BA%E9%A1%B5-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="课件转演示页" />
   </a>
 </p>
 
-**课件 / 文档自动化 · Agent Skill**
+**课件 / 文档自动化 · 智能体技能**
 
 | 能力 | 实现 |
 |---|---|
@@ -115,8 +115,8 @@
 ## 联系我
 
 <p align="center">
-  <a href="mailto:206817575@qq.com"><img src="https://img.shields.io/badge/Email-206817575%40qq.com-E2562A?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Harlan82"><img src="https://img.shields.io/badge/GitHub-Harlan82-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:206817575@qq.com"><img src="https://img.shields.io/badge/%E9%82%AE%E7%AE%B1-206817575%40qq.com-E2562A?style=flat-square&logo=gmail&logoColor=white" alt="邮箱" /></a>
+  <a href="https://github.com/Harlan82"><img src="https://img.shields.io/badge/GitHub-%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub 主页" /></a>
 </p>
 
 <div align="center">

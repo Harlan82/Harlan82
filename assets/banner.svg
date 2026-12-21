@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Harlan82 — Embedded Vision · Agent Skills">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Harlan82 — 嵌入式视觉 · 智能体技能">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -80,7 +80,7 @@
   <!-- 左侧文字 -->
   <g font-family="'Segoe UI','Microsoft YaHei','PingFang SC',system-ui,sans-serif">
     <rect class="bar" x="72" y="62" width="34" height="4" rx="2" fill="url(#accent)"/>
-    <text x="118" y="69" font-family="Consolas,'SFMono-Regular',monospace" font-size="14" letter-spacing="3.2" fill="#ff9a63">EMBEDDED VISION · AGENT SKILLS</text>
+    <text x="118" y="69" font-family="Consolas,'SFMono-Regular',monospace" font-size="15" letter-spacing="2.6" fill="#ff9a63">嵌入式视觉 · 智能体技能库</text>
 
     <text x="70" y="158" font-size="84" font-weight="800" fill="#f0f6fc" letter-spacing="-1">Harlan82</text>
     <text x="73" y="200" font-size="21" fill="#a8b3c2">相机标定 → 数据标注 → YOLO 训练 → 量化部署 → MaixCAM / STM32</text>
@@ -126,8 +126,8 @@
         </g>
         <path d="M-78 -46h16M-78 -46v16M78 -46h-16M78 -46v16M-78 46h16M-78 46v-16M78 46h-16M78 46v-16" stroke="#ffb08a" stroke-width="4" stroke-linecap="round"/>
         <g class="conf">
-          <rect x="44" y="-74" width="70" height="22" rx="6" fill="#E2562A"/>
-          <text class="badge-tex" x="79" y="-59" text-anchor="middle" font-family="Consolas,monospace" font-size="12" font-weight="700" fill="#fff">OBB 0.97</text>
+          <rect x="38" y="-74" width="84" height="22" rx="6" fill="#E2562A"/>
+          <text class="badge-tex" x="80" y="-59" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#fff">旋转框 0.97</text>
         </g>
       </g>
     </g>
