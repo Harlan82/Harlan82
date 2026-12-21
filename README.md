@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill">
-    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill" alt="Typing SVG" />
+  <a href="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill">
+    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=600&size=22&pause=1400&color=E2562A&center=true&vCenter=true&width=640&lines=%E5%B5%8C%E5%85%A5%E5%BC%8F%E8%A7%86%E8%A7%89%E5%B7%A5%E7%A8%8B%E5%B8%88;MaixCAM%20%2F%20YOLO%20%2F%20STM32;PPTX%20%E8%AF%BE%E4%BB%B6%20%E2%86%92%20%E5%8F%AF%E4%BA%A4%E4%BA%92%20SVG%20%E6%BC%94%E7%A4%BA%E9%A1%B5;%E6%8A%8A%E8%B8%A9%E8%BF%87%E7%9A%84%E5%9D%91%E5%86%99%E6%88%90%20Agent%20Skill" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,8 +20,9 @@
 ## 关于我
 
 - 🔭 做 **嵌入式视觉**：相机标定 → 数据标注 → YOLO 训练 → ONNX / INT8 量化 → MaixCAM + STM32 部署
+- 🎬 也做 **课件 / 演示自动化**：中文 PPTX 课件 → 单文件夹可交互 SVG/HTML 演示页，视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜
 - 🧰 主力 **Python / C**，日常 Keil MDK + PyCharm，Windows 上跑 Bash
-- 📝 把真实项目里踩过的坑沉淀成可复用的 **Agent Skill**：[embedded-vision-skills](https://github.com/Harlan82/embedded-vision-skills)
+- 📝 把真实项目里踩过的坑沉淀成可复用的 **Agent Skill**：嵌入式视觉 17 个 + 演示文档 1 个，分仓库维护
 - 🎯 只认一个目标：**同一个坑不踩第二遍**
 
 ## 技术栈
@@ -54,23 +55,47 @@
 
 ## 精选仓库
 
+<table>
+<tr>
+<td valign="top" width="50%">
+
 <p align="center">
   <a href="https://github.com/Harlan82/embedded-vision-skills">
     <img src="https://img.shields.io/badge/%F0%9F%93%A6%20embedded--vision--skills-17%20Agent%20Skills-E2562A?style=for-the-badge&logo=github&logoColor=white" alt="embedded-vision-skills" />
   </a>
+</p>
+
+**嵌入式视觉 · Agent Skills**
+
+| 领域 | 内容 |
+|---|---|
+| 模型转换与量化 | `.pt` → ONNX → MaixHub / TPU-MLIR / Pulsar2，INT8 与 BF16 双路线 |
+| 数据集构建 | 相机照片 → YOLO 标注 → 平台可导入 ZIP，含格式互转与灰度增广 |
+| 嵌入式工程 | MaixCAM 组网、离线验证、类别表改造、标定数据分析 |
+| 方法论 | YOLO 训练调参的源码级事实、无标签真值下的增量闭环 |
+
+</td>
+<td valign="top" width="50%">
+
+<p align="center">
   <a href="https://github.com/Harlan82/pptx-to-svg-deck">
     <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20pptx--to--svg--deck-PPTX%20%E2%86%92%20SVG%20Deck-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="pptx-to-svg-deck" />
   </a>
 </p>
 
-| Skill 领域 | 内容 |
-|---|---|
-| **模型转换与量化** | `.pt` → ONNX → MaixHub / TPU-MLIR / Pulsar2，INT8 与 BF16 双路线 |
-| **数据集构建** | 相机照片 → YOLO 标注 → 平台可导入 ZIP，含格式互转与灰度增广 |
-| **嵌入式工程** | MaixCAM 组网、离线验证、类别表改造、标定数据分析 |
-| **方法论** | YOLO 训练调参的源码级事实、无标签真值下的增量闭环 |
+**课件 / 文档自动化 · Agent Skill**
 
-另一个独立仓库：**[pptx-to-svg-deck](https://github.com/Harlan82/pptx-to-svg-deck)** — 中文课件 PPTX → 可交互 SVG/HTML 演示页（视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜）。
+| 能力 | 实现 |
+|---|---|
+| 视频点击放大 | 封面卡 + 弹窗播放，横屏 / 竖屏 / 1:1，翻页自动暂停 |
+| 先题后答 | `data-step` 分步揭示，题目与答案、连线分开控制 |
+| 记忆翻牌 | 30s 倒计时进度环 → 全部翻面 → 点一张翻一张，3D 卡片动画 |
+| 鱼眼放大镜 | 光标处最大、同行两侧渐次变小，逐字重排不挤不偏 |
+| 质量校验 | 逐页差异比对、遮挡审计、静态自检脚本 |
+
+</td>
+</tr>
+</table>
 
 ## 联系我
 
