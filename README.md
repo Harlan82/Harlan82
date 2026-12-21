@@ -22,7 +22,7 @@
 - 🔭 做 **嵌入式视觉**：相机标定 → 数据标注 → YOLO 训练 → ONNX / INT8 量化 → MaixCAM + STM32 部署
 - 🎬 也做 **课件 / 演示自动化**：中文 PPTX 课件 → 单文件夹可交互 SVG/HTML 演示页，视频弹窗、分步揭示、记忆翻牌、鱼眼放大镜
 - 🧰 主力 **Python / C**，日常 Keil MDK + PyCharm，Windows 上跑 Bash
-- 📝 把真实项目里踩过的坑沉淀成可复用的 **Agent Skill**：嵌入式视觉 17 个 + 演示文档 1 个，分仓库维护
+- 📝 把真实项目里踩过的坑沉淀成可复用的 **Agent Skill**（嵌入式视觉 17 个 + 演示文档 1 个）与配套工具脚本，分仓库维护
 - 🎯 只认一个目标：**同一个坑不踩第二遍**
 
 ## 技术栈
@@ -55,10 +55,6 @@
 
 ## 精选仓库
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
 <p align="center">
   <a href="https://github.com/Harlan82/embedded-vision-skills">
     <img src="https://img.shields.io/badge/%F0%9F%93%A6%20embedded--vision--skills-17%20Agent%20Skills-E2562A?style=for-the-badge&logo=github&logoColor=white" alt="embedded-vision-skills" />
@@ -73,6 +69,25 @@
 | 数据集构建 | 相机照片 → YOLO 标注 → 平台可导入 ZIP，含格式互转与灰度增广 |
 | 嵌入式工程 | MaixCAM 组网、离线验证、类别表改造、标定数据分析 |
 | 方法论 | YOLO 训练调参的源码级事实、无标签真值下的增量闭环 |
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+<p align="center">
+  <a href="https://github.com/Harlan82/maixcam-480-capture">
+    <img src="https://img.shields.io/badge/%F0%9F%93%B7%20maixcam--480--capture-480%C3%97480%20Capture-00A6A6?style=for-the-badge&logo=github&logoColor=white" alt="maixcam-480-capture" />
+  </a>
+</p>
+
+**MaixCAM 采图工具 · Python**
+
+| 能力 | 实现 |
+|---|---|
+| 纯采图 | 480×480 彩色原图落盘，不加载模型、不写标注 |
+| 三路触发 | 固定节拍定时、终端回车补采、`touch` 触发文件 |
+| 反馈提示 | 纯 Python 合成 WAV「滴」一声；无喇叭机型改 LED 闪光 |
+| 可追溯 | 每轮会话目录 + `meta.json` + `采集日志.csv`，坏屏也能跑 |
 
 </td>
 <td valign="top" width="50%">
